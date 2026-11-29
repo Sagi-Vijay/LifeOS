@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "LifeOS",
+    "slug": "lifeos",
+    "scheme": "lifeos",
+    "version": "0.1.4",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "app.lifeos.personal",
+      "allowBackup": false,
+      "versionCode": 5
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-notifications"
+    ]
+  }
+}

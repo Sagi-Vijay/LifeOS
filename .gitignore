@@ -1,0 +1,66 @@
+# Private storage and exports
+/data/
+/private/
+/personal-data/
+/personal-plans/*
+!/personal-plans/BASELINE_TEMPLATE.md
+!/personal-plans/PROJECT_180.md
+!/personal-plans/WEEKLY_REVIEW_TEMPLATE.md
+!/personal-plans/MONTHLY_REVIEW_TEMPLATE.md
+!/personal-plans/OBJECTIVES.md
+!/personal-plans/PRIVATE_INTAKE.md
+/historical-plans/
+/body-measurements/
+/progress-photographs/
+/communication-recordings/
+/personal-journals/
+/LifeOS-Private/
+/private-backups/
+/private-exports/
+/records/
+/health/
+/photos/
+/backups/
+/exports/
+*.sqlite
+*.sqlite3
+*.db
+
+# Credentials and local environment files
+.env
+.env.*
+!.env.example
+credentials*
+secrets*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Explicit private-file markers, including private PDFs, photos and audio
+*.private.*
+*.sensitive.*
+*.local-backup.*
+*.bak
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-wal
+*.db-shm
+*.kdbx
+id_rsa
+id_ed25519
+.DS_Store
+
+# Local development and build artifacts
+/node_modules/
+/.expo/
+/dist/
+/android/
+/.toolchain/
+*.jks
+*.keystore
+
+# Local APK build outputs and signing material
+/build-artifacts/
